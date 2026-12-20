@@ -1,10 +1,20 @@
-- 👋 Hi, I’m @uwuyas
-- 👀 I’m interested in ...stuff
-- 🌱 I’m currently learning ...coding.
-- 💞️ I’m looking to collaborate on ...nothing
-- 📫 How to reach me ... my email : Ayannasharma20@gmail.com
-
-<!---
-uwuyas/uwuyas is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+🩸 - ⭑(:̲̅:̲̅:[̲̅:♡:]̲̅:̲̅:̲̅:̲̅)⭑ -🩸
+"おひめさまにはなれない｡"
+↳"𝗶 𝗰𝗮𝗻'𝘁 𝗯𝗲𝗰𝗼𝗺𝗲 𝗮 𝗽𝗿𝗶𝗻𝗰𝗲𝘀𝘀｡"
+"あのころにはもどれない　もどらない｡"
+↳"𝗶 𝗰𝗮𝗻'𝘁 𝗴𝗼 𝗯𝗮𝗰𝗸 𝘁𝗼 𝘁𝗵𝗮𝘁 𝘁𝗶𝗺𝗲, 𝗶 𝘄𝗼𝗻'𝘁 𝗴𝗼 𝗯𝗮𝗰𝗸｡"
+"おひめさまにはなれない｡"
+↳"𝗶 𝗰𝗮𝗻'𝘁 𝗯𝗲𝗰𝗼𝗺𝗲 𝗮 𝗽𝗿𝗶𝗻𝗰𝗲𝘀𝘀｡"
+"このいたみにはかてない　しかたない｡"
+↳"𝗶 𝗰𝗮𝗻'𝘁 𝘄𝗶𝗻 𝗮𝗴𝗮𝗶𝗻𝘀𝘁 𝘁𝗵𝗶𝘀 𝗽𝗮𝗶𝗻, 𝗶 𝗰𝗮𝗻'𝘁 𝗵𝗲𝗹𝗽 𝗶𝘁｡"
+┣▇▇▇═─ ⊹˙∘.* ꒰ ✚ ꒱ 💉🫀
+𝙉 𝘼 𝙈 𝙄 𝘿 𝘼
+𝙉 𝘼 𝙈 𝙄 𝘿 𝘼
+𝙉 𝘼 𝙈 𝙄 𝘿 𝘼
+𝙉 𝘼 𝙈 𝙄 𝘿 
+∀∀ ∀∀∀ ᯓ🔪🩸
+𝙉 𝘼 𝙈 𝙄 𝘿 𝘼
+𝙉 𝘼 𝙈 𝙄 𝘿 𝘼
+𝙉 𝘼 𝙈 𝙄 𝘿 𝘼
+𝙉 𝘼 𝙈 𝙄 𝘿 𝘼
+꒦꒷🥩🪓⋆ ˖°
